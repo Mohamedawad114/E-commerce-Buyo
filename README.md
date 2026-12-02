@@ -1,4 +1,4 @@
-# 🛒 E-Commerce Backend System (NestJS)
+#  E-Commerce Backend System (NestJS)
 
 A scalable and production-ready E-commerce backend built with **NestJS**, focusing on clean architecture, performance, security, and scalability.
 

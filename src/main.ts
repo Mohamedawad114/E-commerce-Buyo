@@ -21,6 +21,7 @@ async function bootstrap() {
   app.enableCors();
   app.use('/payment/webhook', express.raw({ type: 'application/json' }));
   app.use(helmet(), hpp(), cookieParser());
+  app.enableCors({})
   app.useGlobalPipes(
     new ValidationPipe({ whitelist: true, forbidNonWhitelisted: true }),
   );

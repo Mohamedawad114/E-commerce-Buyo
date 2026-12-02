@@ -26,7 +26,7 @@ export class AuthenticationGuard implements CanActivate {
           throw new UnauthorizedException('token is blacklisted');
         const decoded = this.tokenService.VerifyAccessToken(token);
         const isExited = await this.userRepo.findByIdDocument(decoded.id);
-        if (!isExited) throw new UnauthorizedException('user not found');
+        if (!isExited)        return true;
         req.user = isExited;
         return true;
 

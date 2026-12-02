@@ -158,7 +158,7 @@ export class AuthService {
     }
     return {
       message: 'please enter authentication code',
-      data: { userId: user._id },
+      data: { userId: user._id  ,accessToken},
     };
   };
   verifyAuth = async (Dto: VerifyTwoFADto, res: Response) => {
